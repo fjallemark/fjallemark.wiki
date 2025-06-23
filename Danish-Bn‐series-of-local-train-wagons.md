@@ -1,18 +1,21 @@
-From 1971 to 2010, these carriages were used mainly in DSB local and regional trains, but also in some intercity trains.
+From 1971 to 2010, these cars were used mainly in DSB local and regional trains, but also in some intercity trains.
 In most of the local and regional trains *control cars* were used in push-pull trains.
 
-Over the years, the carriages were modified and adapted to specific requirements, for example push-pull trains pulled by class MO diesel cars and class EA electric locomotives. Some wagons were adapted to be used in the Great Belt tunnel.
+Over the years, the cars were modified and adapted to specific requirements, for example push-pull trains pulled by class MO diesel cars and class EA electric locomotives. Some cars were adapted to be used in the Great Belt tunnel.
 
-The carriages started to phased out in the beginning of the 90's. Some where sold to other Danish private operators, a lot of them enden in Iran, and of course many of the carriages where scrapped. Starting in 2006 the remaning carriages where foiled i blue. 
+The cars started to phased out in the beginning of the 90's. Some where sold to other Danish private operators, a lot of them enden in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue. 
 
 ## Some highlights: 
-- 1971 where DSB new design applied from carriage 725.
+- 1971 where DSB new design applied from carriage 725. Previous delivered cars
 - 1975 where carriages retrofitted with electrical heating. 
+- 2006 remaining cars where foiled i blue.
 
 ## Classes
+### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o**.
 - **Bno** 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
 - **Bn-o** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
+### Control cars
 - **ABns** in operation 1989-2003.
 - **ADns** used 1994-2006
 
