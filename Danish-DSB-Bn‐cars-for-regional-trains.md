@@ -5,7 +5,7 @@ Over the years, the cars were modified and adapted to specific requirements, for
 
 The cars started to phased out in the beginning of the 90's. Some where sold to other Danish and Nordic private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
 
-## Some highlights: 
+## Some highlights
 - 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
 - 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
 - 1972 Scandia in Randers delivers the first **Bns** control car.
