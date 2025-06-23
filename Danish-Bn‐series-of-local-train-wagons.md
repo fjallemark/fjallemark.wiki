@@ -21,6 +21,7 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
 - **Bn-v** was a reclassification during 1990-1993 of **Bn** cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
+- **An** where 14 1'class cars used 1972-1991 primarily on the Coastal line. These cars were 1991 rebuilt to 2'class with , initially classified as **Ban** but later same year reclassified to **BDan** flex room with 10 folding seats and space for bicycles and strollers.
 ### Control cars
 - **Bns** version 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** version 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
