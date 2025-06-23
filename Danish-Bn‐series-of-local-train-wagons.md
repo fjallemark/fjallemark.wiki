@@ -10,7 +10,11 @@ The carriages started to phased out in the beginning of the 90's. Some where sol
 - 1975 where carriages retrofitted with electrical heating. 
 
 #### Classes
-- **Bn** 
-- **Bno** in operation 1974-78 used in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**. See [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bno&typenr=)
-- **ABns** in operation 1989-2003. See [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=ABns&typenr=1)
+- **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o**.
+- **Bno** 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
+- **Bn-o** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
+- **ABns** in operation 1989-2003.
 - **ADns** used 1994-2006
+
+#### Further reading
+- **[jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=)
