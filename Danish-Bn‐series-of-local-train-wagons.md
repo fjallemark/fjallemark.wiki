@@ -7,11 +7,13 @@ The cars started to phased out in the beginning of the 90's. Some where sold to 
 
 ## Some highlights: 
 - 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
+- 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
 - 1990 where door handles started to have a white background. Completed during 1993.
 - 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
 - 2006 remaining cars where foiled i blue.
+- 2010 was last year with **Bn**-family of cars in regular operation.
 
 ## Classes
 The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. 
