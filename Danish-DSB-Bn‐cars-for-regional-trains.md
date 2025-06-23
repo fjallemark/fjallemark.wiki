@@ -1,4 +1,4 @@
-From 1971 to 2010, these cars were used mainly in DSB local and regional trains, but also in some intercity trains.
+From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Sjælland, but also in some intercity trains.
 In most of the local and regional trains *control cars* were used in push-pull trains.
 
 Over the years, the cars were modified and adapted to specific requirements, for example push-pull trains pulled by class MO diesel cars and class EA electric locomotives. Some cars were adapted to be used in the Great Belt tunnel.
