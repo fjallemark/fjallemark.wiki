@@ -41,4 +41,5 @@ The class labelling has been changed many times during the years. Some changes a
 - **ADns-e** in operation 1990-2010. These were rebuilt from **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 
 ## Further reading
-- Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=)
+- Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
+- Examples of train compositions 1972-2010 with some trains with **Bn** cars at [jernhesten.dk](http://www.jernhesten.dk/Forbillede/togstammer.asp?Selskab=DSB&startaar=1972&slutaar=2010).
