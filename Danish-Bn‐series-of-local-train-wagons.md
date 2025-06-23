@@ -15,6 +15,8 @@ The cars started to phased out in the beginning of the 90's. Some where sold to 
 The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. 
 ### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
+- **Ban** where a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
+- **BDan** where 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
 - **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
