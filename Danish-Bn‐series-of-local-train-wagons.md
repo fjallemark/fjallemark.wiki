@@ -6,7 +6,9 @@ Over the years, the cars were modified and adapted to specific requirements, for
 The cars started to phased out in the beginning of the 90's. Some where sold to other Danish and Nordic private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
 
 ## Some highlights: 
+- 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
 - 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
+- 1972 Scandia in Randers delivers the first **Bns** control car.
 - 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
