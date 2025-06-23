@@ -1,1 +1,1 @@
-Welcome to the fjallemark wiki!
+My WIKI is intended for public notes on different subjects.
