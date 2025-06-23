@@ -5,10 +5,11 @@ Over the years, the carriages were modified and adapted to specific requirements
 
 The carriages started to phased out in the beginning of the 90's. Some where sold to other Danish private operators, a lot of them enden in Iran, and of course many of the carriages where scrapped. Starting in 2006 the remaning carriages where foiled i blue. 
 
-Some highlights: 
+#### Some highlights: 
 - 1971 where DSB new design applied from carriage 725.
 - 1975 where carriages retrofitted with electrical heating. 
 
+#### Classes
 - **Bn** 
 - **Bno** in operation 1974-78 used in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**. See [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bno&typenr=)
 - **ABns** in operation 1989-2003. See [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=ABns&typenr=1)
