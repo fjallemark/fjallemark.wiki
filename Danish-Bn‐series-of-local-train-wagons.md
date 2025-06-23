@@ -14,9 +14,12 @@ The cars started to phased out in the beginning of the 90's. Some where sold to 
 The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications.
 ### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
+- **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
+- **Bn-o** and **BN-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
+- **Bn-v** was a reclassification during 1990-1993 of **Bn* cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**,
+### Control cars. The i-suffix denotes cars with non-smoking compartments only.
 - **Bno** 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
-- **Bn-o** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
-### Control cars
+
 - **ABns** in operation 1989-2003.
 - **ADns** used 1994-2006
 
