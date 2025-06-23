@@ -22,8 +22,11 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-v** was a reclassification during 1990-1993 of **Bn** cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
 ### Control cars. The i-suffix denotes cars with non-smoking compartments only.
-- **Bns** in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
-
+- **Bns** version 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
+- **Bns** version 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
+- **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
+- **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
+- **Bns-e** werw 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
 - **ABns** in operation 1989-2003.
 - **ADns** used 1994-2006
 
