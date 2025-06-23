@@ -30,8 +30,11 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
 - **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
 - **Bns-e** werw 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
-- **ABns** in operation 1989-2003.
-- **ADns** used 1994-2006
+- **ABns** in operation 1989-2003. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989, and then rebuilt again 1990 to **ADns-e**.
+- **ADns** version 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns** version 2 in operation 1990-1993. These were rebuilt from **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns-e** in operation 1990-2010. These were rebuilt from **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=)
