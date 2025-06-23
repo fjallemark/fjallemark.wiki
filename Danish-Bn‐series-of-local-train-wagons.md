@@ -3,7 +3,7 @@ In most of the local and regional trains *control cars* were used in push-pull t
 
 Over the years, the cars were modified and adapted to specific requirements, for example push-pull trains pulled by class MO diesel cars and class EA electric locomotives. Some cars were adapted to be used in the Great Belt tunnel.
 
-The cars started to phased out in the beginning of the 90's. Some where sold to other Danish private operators, a lot of them enden in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue. 
+The cars started to phased out in the beginning of the 90's. Some where sold to other Danish and Nordic private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue. 
 
 ## Some highlights: 
 - 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
