@@ -6,11 +6,12 @@ Over the years, the cars were modified and adapted to specific requirements, for
 The cars started to phased out in the beginning of the 90's. Some where sold to other Danish private operators, a lot of them enden in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue. 
 
 ## Some highlights: 
-- 1971 where DSB new design applied from carriage 725. Previous delivered cars
-- 1975 where carriages retrofitted with electrical heating. 
+- 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
+- 1975 where older cars retrofitted with electrical heating. 
 - 2006 remaining cars where foiled i blue.
 
 ## Classes
+The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications.
 ### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o**.
 - **Bno** 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
