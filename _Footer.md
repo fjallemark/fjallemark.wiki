@@ -1,1 +1,1 @@
-&copy;
+&copy; Stefan Fjällemark 2025
