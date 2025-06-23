@@ -18,7 +18,8 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
-- **Bn-v** was a reclassification during 1990-1993 of **Bn** cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**,
+- **Bn-v** was a reclassification during 1990-1993 of **Bn** cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**.
+- **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
 ### Control cars. The i-suffix denotes cars with non-smoking compartments only.
 - **Bno** 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
 
