@@ -15,6 +15,7 @@ The cars started to phased out in the beginning of the 90's. Some where sold to 
 - 1990 where door handles started to have a white background. Completed during 1993.
 - 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
 - 1995 cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
+- 2004 were several out of service cars were shipped to Iran.
 - 2006 remaining cars where foiled i blue.
 - 2010 was last year with **Bn**-family of cars in regular operation.
 
