@@ -21,4 +21,4 @@ The class labelling has been changed many times during the years. Some changes a
 - **ADns** used 1994-2006
 
 ## Further reading
-- [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=)
+- Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=)
