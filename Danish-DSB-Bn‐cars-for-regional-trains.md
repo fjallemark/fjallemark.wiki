@@ -14,7 +14,7 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
-- 1990 where door handles started to have a white background. Completed during 1993.
+- 1989 where door handles started to have a white background. Completed during 1993.
 - 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
 - 1995 cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
 - 2004 were several out of service cars were shipped to Iran.
