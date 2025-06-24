@@ -3,7 +3,7 @@ In most of the local and regional trains *control cars* were used in push-pull t
 
 The cars were initially steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
 
-The "Internal Train Control" (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted to  push-pull trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the "time-multiplexed push-pull train control" (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
+The Internal Train Control (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted for trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the "time-multiplexed push-pull train control" (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
 
 The cars started to be phased out in the beginning of the 90's. Some where sold to other Danish and Swedish private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
 
@@ -24,14 +24,15 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 
 ## Classes
 The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
-- **a** former 1st class car, example **Ban** after rebuilding of **An** to 2nd class.
-- **-e** control car with ZWS for remote control of electric locomotives.
-- **-i** car with non-smoking compartments only.
-- **o** Bn with Mo remote control A+B on the Frederikssund line 1974-78.
-- **-o** emergency brake override for cars from 1995, required for the Great Belt tunnel.
-- **s** control car.
-- **-v** renovation program 2 for Bn cards 1990-1993.
-- **-x** special equipment.
+- **a** = former 1st class car, example **Ban** after rebuilding of **An** to 2nd class.
+- **-e** = control car with ZWS for remote control of electric locomotives.
+- **-i** = car with non-smoking compartments only.
+- **o** = Bn with Mo remote control cabling A+B on the Frederikssund line 1974-78.
+- **-o** = emergency brake override for cars from 1995, required for the Great Belt tunnel.
+- **s** = control car.
+- **-v** = renovation program 2 for Bn cars 1990-1993.
+- **-x** = special equipment.
+- **z** = special use.
 
 ### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
