@@ -1,13 +1,13 @@
-From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Sjælland, but also in some intercity trains.
-In most of the local and regional trains *control cars* were used in push-pull trains.
+From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Zealand, but also in some intercity trains.
+In most of the local and regional trains *control cars* were used in push-pull trains. The cars were steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
 
-Over the years, the cars were modified and adapted to specific requirements, for example push-pull trains pulled by class MO diesel cars and class EA electric locomotives. Some cars were adapted to be used in the Great Belt tunnel.
+The "Internal Train Control" (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted to  push-pull trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the "time-multiplexed push-pull train control" (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
 
-The cars started to phased out in the beginning of the 90's. Some where sold to other Danish and Nordic private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
+The cars started to be phased out in the beginning of the 90's. Some where sold to other Danish and Swedish private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
 
 ## Some highlights
 - 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
-- 1971 where DSB new design applied from carriage 725. Previous delivered cars where repainted.
+- 1971 where DSB new design applied from carriage 725. Previous delivered cars where eventually repainted.
 - 1972 Scandia in Randers delivers the first **Bns** control car.
 - 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
@@ -18,6 +18,7 @@ The cars started to phased out in the beginning of the 90's. Some where sold to 
 - 2004 were several out of service cars were shipped to Iran.
 - 2006 remaining cars where foiled i blue.
 - 2010 was last year with **Bn**-family of cars in regular operation.
+- 2011 was scrapping completed.
 
 ## Classes
 The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. 
@@ -33,16 +34,16 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
 - **An** where 14 1'class cars used 1972-1991 primarily on the Coastal line. These cars were 1991 rebuilt to 2'class with , initially classified as **Ban** but later same year reclassified to **BDan** flex room space for bicycles and strollers.
 ### Control cars
-- **Bns** version 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
-- **Bns** version 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
+- **Bns** type 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
+- **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
 - **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
-- **Bns-e** werw 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
+- **Bns-e** were 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
 - **ABns** in operation 1989-2003. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989, and then rebuilt again 1990 to **ADns-e**.
-- **ADns** version 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ADns** version 2 in operation 1990-1993. These were rebuilt from **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ADns-e** in operation 1990-2010. These were rebuilt from **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
+- **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
