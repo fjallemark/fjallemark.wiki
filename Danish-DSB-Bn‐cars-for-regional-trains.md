@@ -1,5 +1,7 @@
 From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Zealand, but also in some intercity trains.
-In most of the local and regional trains *control cars* were used in push-pull trains. The cars were steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
+In most of the local and regional trains *control cars* were used in push-pull trains. 
+
+The cars were initially steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
 
 The "Internal Train Control" (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted to  push-pull trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the "time-multiplexed push-pull train control" (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
 
