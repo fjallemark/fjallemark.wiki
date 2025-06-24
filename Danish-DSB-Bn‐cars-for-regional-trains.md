@@ -23,7 +23,16 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 2011 was scrapping completed.
 
 ## Classes
-The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. 
+The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
+- **a** former 1st class car, example **Ban** after rebuilding of **An** to 2nd class.
+- **-e** control car with ZWS for remote control of electric locomotives.
+- **-i** car with non-smoking compartments only.
+- **o** Bn with Mo remote control A+B on the Frederikssund line 1974-78.
+- **-o** emergency brake override for cars from 1995, required for the Great Belt tunnel.
+- **s** control car.
+- **-v** renovation program 2 for Bn cards 1990-1993.
+- **-x** special equipment.
+
 ### Passenger cars
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
 - **Ban** where a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
@@ -34,7 +43,7 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
 - **Bn-v** was a reclassification during 1990-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
-- **An** where 14 1'class cars used 1972-1991 primarily on the Coastal line. These cars were 1991 rebuilt to 2'class with , initially classified as **Ban** but later same year reclassified to **BDan** flex room space for bicycles and strollers.
+- **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were 1991 rebuilt to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** flex room space for bicycles and strollers.
 ### Control cars
 - **Bns** type 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
