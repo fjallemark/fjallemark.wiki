@@ -32,7 +32,7 @@ The class labelling has been changed many times during the years. Some changes a
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
-- **Bn-v** was a reclassification during 1990-1993 of **Bn** cars where the door handles had white background. Later during the 90's, the cars where reclassed back to **Bn**.
+- **Bn-v** was a reclassification during 1990-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants.
 - **An** where 14 1'class cars used 1972-1991 primarily on the Coastal line. These cars were 1991 rebuilt to 2'class with , initially classified as **Ban** but later same year reclassified to **BDan** flex room space for bicycles and strollers.
 ### Control cars
