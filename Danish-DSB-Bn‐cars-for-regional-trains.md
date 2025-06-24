@@ -25,6 +25,7 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 ## Classes
 The class labelling for individual cars has been changed during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
 - **a** = former 1st class car, example **Ban** after rebuilding of **An** to 2nd class.
+- **-d** = Bn car with both steam and electric heating.
 - **-e** = control car with ZWS for remote control of electric locomotives.
 - **-i** = car with non-smoking compartments only.
 - **o** = Bn with Mo remote control cabling A+B on the Frederikssund line 1974-78.
