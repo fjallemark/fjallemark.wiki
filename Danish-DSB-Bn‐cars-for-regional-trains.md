@@ -23,7 +23,7 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 2011 was scrapping completed.
 
 ## Classes
-The class labelling has been changed many times during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
+The class labelling for individual cars has been changed during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
 - **a** = former 1st class car, example **Ban** after rebuilding of **An** to 2nd class.
 - **-e** = control car with ZWS for remote control of electric locomotives.
 - **-i** = car with non-smoking compartments only.
