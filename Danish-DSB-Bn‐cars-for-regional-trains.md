@@ -82,7 +82,7 @@ The last years in 87-89 it was only **Bns-d**. It was the last place with regula
 ### The South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** in rush hour trains. These trains ran up to about 1990.
 ### North West Line
-*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. **Bn**-trains were replaced with double decker trains in 2002.
+*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
 - Examples of train compositions with some trains with **Bn** cars: 
