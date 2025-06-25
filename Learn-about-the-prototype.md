@@ -6,9 +6,9 @@ In this page, i will provide some useful links for finding information about mai
 - [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calnedar.
 - [**FREMO Forum**](https://forum.fremo-net.eu/) is where all aspects of module model railways are discussed. Access requires FREMO membership.
 - [**Yellow Pages**](https://g-zi.de/FYP/Main.php) is a site for administering meetings, operation places,  waybills, etc. Access requires FREMO membership.
-- [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norvegian.
+- [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norwegian.
+- [**The Vehicle Picture Collection**](https://pc2.pxtr.de/) is a site with small icon-like pictograms of most European rolling stock. These images are used by several sites to illustrate rolling stock and train composittions.
 ## Denmark
-
 All references in Danish unless otherwise specified.
 - [**Danish rolling stock**](https://www.jernbanen.dk/) is a comprehensive reference for knowledge about classes of locomotives and the history of individual locomotives in DSB and private operators. 
 - [**Danish DSB rolling stock classification**](https://www.farallon.dk/dokuwiki/doku.php?id=jernbaner:litra) from 1893 until today explained. 
