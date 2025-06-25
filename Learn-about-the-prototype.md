@@ -2,7 +2,7 @@
 When planning model train operations, many hobbyists has the ambition to be as close to the prototype as possible.
 In this page, i will provide some useful links for finding information about mainly Scandinavian operation.
 ## International
-- [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calnedar.
+- [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calendar.
 - [**FREMO Forum**](https://forum.fremo-net.eu/) is where all aspects of module model railways are discussed. Access requires FREMO membership.
 - [**Yellow Pages**](https://g-zi.de/FYP/Main.php) is a site for administering meetings, operation places,  waybills, etc. Access requires FREMO membership.
 - [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norwegian.
