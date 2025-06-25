@@ -14,6 +14,8 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
+- 1987 werw the maintenance facilities be in Kalundborg and in Nykøbing Sjælland, which affected car classification.
+Subscript v for maintenance in Kalundborg disappeared around 1991.
 - 1989 where door handles started to have a white background.
 - 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
 - 1995 cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
@@ -28,10 +30,12 @@ The class labelling for individual cars has been changed during the years. Some 
 - **-d** = Bn car with both steam and electric heating.
 - **-e** = control car with ZWS for remote control of electric locomotives.
 - **-i** = car with non-smoking compartments only.
+- **-n** = cars that had maintenance in Nykøbing F from 1987.
 - **o** = Bn with Mo remote control cabling A+B on the Frederikssund line 1974-78.
 - **-o** = emergency brake override for cars from 1995, required for the Great Belt tunnel.
 - **s** = control car.
-- **-v** = renovation program 2 for Bn cars 1990-1993.
+- **-v** = from 1987 for cars that had maintenance in Kalundborg, 
+- **-v** = from 1991 cars who went through renovation program 2 for **Bn** cars 1991-1993.
 - **-x** = special equipment.
 - **z** = special use.
 
@@ -42,8 +46,10 @@ The class labelling for individual cars has been changed during the years. Some 
 - **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line with formation **Mo-Bno-Bno-Mo** From 1984 reclassed to **Bn**.
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
+- **Bn-n** was used 1987-1991 denoting that the cars were maintained in Nykøbing F. These cars also had the Nykøbing F city coat of arms labelled beside one door.
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
-- **Bn-v** was a reclassification during 1990-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
+- **Bn-v** was used 1987-1991 denoting that the cars were maintained in Kalundborg. These cars also had the Kalundborg city coat of arms labelled beside one door. These cars where reclassed back to **Bn** in 1991.
+- **Bn-v** was a reclassification during 1991-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild 1991 with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants. Retired in 1997.
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
 ### Control cars
@@ -58,6 +64,8 @@ The class labelling for individual cars has been changed during the years. Some 
 - **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 ## Operations on Specific Lines
+### The Coastal Line
+*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only one having 1st class **An** cars. Before the electrification
 ### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
@@ -65,8 +73,12 @@ After that, the **Cll** carriages were replaced with **Bno** carriages, but the 
 In January 1978, class **Mo** was replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
 
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
+### The South Line
+
 ### Little South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** in rush hour trains. These trains ran up to about 1990.
+### North West Line
+*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. During 90's **Bn-v** cars where primarily used on this line.
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
 - Examples of train compositions with some trains with **Bn** cars: 
