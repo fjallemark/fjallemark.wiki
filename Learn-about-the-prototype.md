@@ -1,6 +1,5 @@
 # Background
 When planning model train operations, many hobbyists has the ambition to be as close to the prototype as possible.
-
 In this page, i will provide some useful links for finding information about mainly Scandinavian operation.
 ## International
 - [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calnedar.
