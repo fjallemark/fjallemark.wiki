@@ -13,6 +13,8 @@ All references in Danish unless otherwise specified.
 All references in Swedish unless otherwise specified.
 - [**Swedish locomotives**](https://www.svenska-lok.se/) is the go to reference for knowledge about classes of locomotives and the history of individual locomotives. This site is linked with the [**Danish rolling stock**](https://www.jernbanen.dk/) site.
 - [**Swedish MJ WIKI**](https://www.svenskmjwiki.se/Index) is a site filled with knowledge of model railway construction and operation.
+- [**Swedish MJ Forum**](https://www.svensktmjforum.se/forum/index.php) is where model railways are discussed. Requires a user account.
+- [**Swedish Module Forum**](https://www.modulsyd.se/forum) is where building and operating modules are discussed. Full access requires a user account.
 ## Norway
 All references in Norwegian unless otherwise specified.
 - [**Semaforen**](https://sando.co/) is a private site with historic information about railways in Norway.
