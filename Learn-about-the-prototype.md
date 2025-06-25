@@ -4,13 +4,9 @@ In this page, i will provide some useful links for finding information about mai
 ## International
 - [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calendar.
 - [**FREMO Forum**](https://forum.fremo-net.eu/) is where all aspects of module model railways are discussed. Access requires FREMO membership.
-- [**Yellow Pages**](https://g-zi.de/FYP/Main.php) is a site for administering meetings, operation places,  waybills, etc. Access requires FREMO membership.
 - [**NOHAB-GM Group**](https://nohab-gm.de/) is a German site full with data and images of the NOHAB made round-noses.
-- [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norwegian.
 - [**Wagon Web**](https://www.vagonweb.cz/?&lang=en) is a site dedicated to European railway passenger cars, electric or diesel units, trail cars... in short to everything, what is usually used to convey passengers. A useful feature is train formations. Scandinavian train formations are available from about 2023, Norway from 2018.
-- [**The Vehicle Picture Collection**](https://pc2.pxtr.de/) is a site with small icon-like pictograms of most European rolling stock. These images are used by several sites to illustrate rolling stock and train compositions.
-- [**Wagon Card App**](https://wagoncardapp.azurewebsites.net/) to print cards for locomotives, passenger- and freight cars. This site supports A6L-format, widely used at scale H0 module meetings.
-- [**The Fastclock App**](https://fastclock.azurewebsites.net/) is a cloud based fast clock for model railway operation. Runs on any devices. Specific meeting clocks can be created and managed through the app.
+
 ## Denmark
 All references in Danish unless otherwise specified.
 - [**Danish Model Railway Association**](https://dmju.dk/) is an umbrella organisation for Danish model railway clubs.
@@ -35,3 +31,9 @@ All references in Norwegian unless otherwise specified.
 - [**Jernbanen.net**](https://jernbane.net/) is a forum for all kinds of railway oriented things. The site also have an extensive picture gallery of primarily Scandinavian rolling stock. Full access requires paid user account.
 - [**Semaforen**](https://sando.co/) is a private site with historic information about railways in Norway.
 
+## Tools for model railway operation
+- [**Yellow Pages**](https://g-zi.de/FYP/Main.php) is a site for administering meetings, operation places,  waybills, etc. Access requires FREMO membership.
+- [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norwegian.
+- [**The Vehicle Picture Collection**](https://pc2.pxtr.de/) is a site with small icon-like pictograms of most European rolling stock. These images are used by several sites to illustrate rolling stock and train compositions.
+- [**Wagon Card App**](https://wagoncardapp.azurewebsites.net/) to print cards for locomotives, passenger- and freight cars. This site supports A6L-format, widely used at scale H0 module meetings.
+- [**The Fastclock App**](https://fastclock.azurewebsites.net/) is a cloud based fast clock for model railway operation. Runs on any devices. Specific meeting clocks can be created and managed through the app.
