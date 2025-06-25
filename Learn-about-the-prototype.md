@@ -29,6 +29,7 @@ All references in Swedish unless otherwise specified.
 All references in Norwegian unless otherwise specified.
 - [**Model Railway Association**](https://modelljernbaneforeningen.no/) is an umbrella organisation for Norwegian model railway hobbyists. They also publish the magazine MJ-bladet distributed to members.
 - [**Jernbanen.net**](https://jernbane.net/) is a forum for all kinds of railway oriented things. The site also have an extensive picture gallery of primarily Scandinavian rolling stock. Full access requires paid user account.
+- [**The Railway in Norway**](https://www.jernbanedirektoratet.no/jernbanen-i-norge/) have an interactive map of the railway network in Norway. See all the different railway routes and read more about each individual route.
 - [**Semaforen**](https://sando.co/) is a private site with historic information about railways in Norway.
 
 ## Tools for model railway operation
