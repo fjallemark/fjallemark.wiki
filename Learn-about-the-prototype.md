@@ -9,6 +9,8 @@ In this page, i will provide some useful links for finding information about mai
 - [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norwegian.
 - [**Wagon Web**](https://www.vagonweb.cz/?&lang=en) is a site dedicated to European railway passenger cars, electric or diesel units, trail cars... in short to everything, what is usually used to convey passengers. A useful feature is train formations. Scandinavian train formations are available from about 2023, Norway from 2018.
 - [**The Vehicle Picture Collection**](https://pc2.pxtr.de/) is a site with small icon-like pictograms of most European rolling stock. These images are used by several sites to illustrate rolling stock and train compositions.
+- [**Wagon Card App**](https://wagoncardapp.azurewebsites.net/) to print cards for locomotives, passenger- and freight cars. This site supports A6L-format, widely used at scale H0 module meetings.
+- [**The Fastclock App**](https://fastclock.azurewebsites.net/) is a cloud based fast clock for model railway operation. Runs on any devices. Specific meeting clocks can be created and managed through the app.
 ## Denmark
 All references in Danish unless otherwise specified.
 - [**Danish rolling stock**](https://www.jernbanen.dk/) is a comprehensive reference for knowledge about classes of locomotives and the history of individual locomotives in DSB and private operators. 
