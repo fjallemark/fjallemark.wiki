@@ -11,7 +11,7 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
 - 1971 where DSB new design applied from carriage 725. Previous delivered cars where eventually repainted.
 - 1972 Scandia in Randers delivers the first **Bns** control car.
-- 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line, formation **Mo-Bno-Bno-Mo**.
+- 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
 - 1989 where door handles started to have a white background.
@@ -39,7 +39,7 @@ The class labelling for individual cars has been changed during the years. Some 
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
 - **Ban** where a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
 - **BDan** where 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
-- **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line. From 1984 reclassed to **Bn**.
+- **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line with formation **Mo-Bno-Bno-Mo** From 1984 reclassed to **Bn**.
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
