@@ -57,14 +57,16 @@ The class labelling for individual cars has been changed during the years. Some 
 - **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
-
-## The Fredriksund Line
+## Operations on Specific Lines
+### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
 
 In January 1978, class **Mo** was replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
 
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
+### Little South Line
+*Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** in rush hour trains. These trains ran up to about 1990.
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
 - Examples of train compositions with some trains with **Bn** cars: 
