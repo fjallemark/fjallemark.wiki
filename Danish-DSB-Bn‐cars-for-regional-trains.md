@@ -43,6 +43,7 @@ The class labelling for individual cars has been changed during the years. Some 
 - **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
 - **Ban** where a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
 - **BDan** where 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
+- **BDn-o** were four cars with emergency brake override for driving in the Great Belt Tunnel and flex space in the center compartment for bicycles and strollers. Rebuilt from **Bn-o** around 1992 and reclassified to **Bn-o** around 2003.
 - **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line with formation **Mo-Bno-Bno-Mo** From 1984 reclassed to **Bn**.
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
 - **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
