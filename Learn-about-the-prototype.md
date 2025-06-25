@@ -12,6 +12,7 @@ In this page, i will provide some useful links for finding information about mai
 - [**The Fastclock App**](https://fastclock.azurewebsites.net/) is a cloud based fast clock for model railway operation. Runs on any devices. Specific meeting clocks can be created and managed through the app.
 ## Denmark
 All references in Danish unless otherwise specified.
+- [**Danish Model Railway Association**](https://dmju.dk/) is an umbrella organisation for Danish model railway clubs.
 - [**Danish rolling stock**](https://www.jernbanen.dk/) is a comprehensive reference for knowledge about classes of locomotives and the history of individual locomotives in DSB and private operators. 
 - [**Danish DSB rolling stock classification**](https://www.farallon.dk/dokuwiki/doku.php?id=jernbaner:litra) from 1893 until today explained. 
 - [**Jernhesten**](http://www.jernhesten.dk/Forbillede/index.htm) with information about when rolling stock was in operation, examples of observed train compositions. While primarily about Danish trains, the site also have data about DB, DB AG, DR, SBB, ÖBB, FS, SNCF, SNCB, SJ, NS, etc.
