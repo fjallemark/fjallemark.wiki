@@ -24,6 +24,7 @@ All references in Swedish unless otherwise specified.
 - [**Swedish MJ Forum**](https://www.svensktmjforum.se/forum/index.php) is where model railways are discussed. Requires a user account.
 - [**Swedish Module Forum**](https://www.modulsyd.se/forum) is where building and operating modules are discussed. Full access requires a user account.
 - [**UIC reclassification 1968**](https://www.skaj.se/medlemmar/historiskt/uicmarkning/) is a cross reference between old and current classification of Swedish freight cars.
+- [**Green Cargo Freight Car Reference**](https://www.greencargo.com/boka-transport/godsvagnshandboken) with pictures and descriptions of each type.
 ## Norway
 All references in Norwegian unless otherwise specified.
 - [**Jernbanen.net**](https://jernbane.net/) is a forum for all kinds of railway oriented things. The site also have an extensive picture gallery of primarily Scandinavian rolling stock. Full access requires paid user account.
