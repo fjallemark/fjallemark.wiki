@@ -78,9 +78,8 @@ After that, the **Cll** carriages were replaced with **Bno** carriages, but the 
 In January 1978, class **Mo** was replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
 
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
-### The South Line
 
-### Little South Line
+### The South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** in rush hour trains. These trains ran up to about 1990.
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. During 90's **Bn-v** cars where primarily used on this line.
