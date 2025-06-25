@@ -60,4 +60,4 @@ The class labelling for individual cars has been changed during the years. Some 
 
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
-- Examples of train compositions 1972-2010 with some trains with **Bn** cars at [jernhesten.dk](http://www.jernhesten.dk/Forbillede/togstammer.asp?Selskab=DSB&startaar=1972&slutaar=2010).
+- Examples of train compositions with some trains with **Bn** cars at [jernhesten.dk](http://www.jernhesten.dk/Forbillede/Soegtogstammerviamodel.asp?Vogntype=Bn-2&Selskab=DSB).
