@@ -53,6 +53,7 @@ The class labelling for individual cars has been changed during the years. Some 
 - **Bn-v** was used 1987-1991 denoting that the cars were maintained in Kalundborg. These cars also had the Kalundborg city coat of arms labelled beside one door. These cars where reclassed back to **Bn** in 1991.
 - **Bn-v** was a reclassification during 1991-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
 - **Bn-x** where two **Bn**-cars rebuild 1991 with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants. Retired in 1997.
+- **Bnz** was a single car that was temporary reclassified 1988-1990 as reserve for reserve express train.
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
 ### Control cars
 - **Bns** type 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
