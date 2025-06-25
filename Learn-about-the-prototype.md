@@ -26,5 +26,6 @@ All references in Swedish unless otherwise specified.
 - [**UIC reclassification 1968**](https://www.skaj.se/medlemmar/historiskt/uicmarkning/) is a cross reference between old and current classification of Swedish freight cars.
 ## Norway
 All references in Norwegian unless otherwise specified.
+- [**Jernbanen.net**](https://jernbane.net/) is a forum for all kinds of railway oriented things. The site also have an extensive picture gallery of primarily Scandinavian rolling stock. Full access requires paid user account.
 - [**Semaforen**](https://sando.co/) is a private site with historic information about railways in Norway.
 
