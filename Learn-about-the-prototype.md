@@ -2,7 +2,7 @@
 When planning model train operations, many hobbyists has the ambition to be as close to the prototype as possible.
 In this page, i will provide some useful links for finding information about mainly Scandinavian operation.
 ## International
-- [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calendar.
+- [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calendar. Primarly German, but limited translation to other languages.
 - [**FREMO Forum**](https://forum.fremo-net.eu/) is where all aspects of module model railways are discussed. Access requires FREMO membership.
 - [**NOHAB-GM Group**](https://nohab-gm.de/) is a German site full with data and images of the NOHAB made round-noses.
 - [**Wagon Web**](https://www.vagonweb.cz/?&lang=en) is a site dedicated to European railway passenger cars, electric or diesel units, trail cars... in short to everything, what is usually used to convey passengers. A useful feature is train formations. Scandinavian train formations are available from about 2023, Norway from 2018.
