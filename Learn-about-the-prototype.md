@@ -2,8 +2,13 @@
 When planning model train operations, many hobbyists has the ambition to be as close to the prototype as possible.
 
 In this page, i will provide some useful links for finding information about mainly Scandinavian operation.
-
+## International
+- [**FREMO**](https://www.fremo-net.eu/en/home) **Freundeskreises Europäischer Modellbahner** is a German association open for also international members. The site has a lot to offer for module hobbyists and a meeting calnedar.
+- [**FREMO Forum**](https://forum.fremo-net.eu/) is where all aspects of module model railways are discussed. Access requires FREMO membership.
+- [**Yellow Pages**](https://g-zi.de/FYP/Main.php) is a site for administering meetings, operation places,  waybills, etc. Access requires FREMO membership.
+- [**The Module Registry**](https://moduleregistry.azurewebsites.net/) is a site for administering meetings, operation places,  waybills, etc. This site is primarily used by Scandinavian users. Access requires invitation to create a user account. Supports English, German, Danish, Swedish and Norvegian.
 ## Denmark
+
 All references in Danish unless otherwise specified.
 - [**Danish rolling stock**](https://www.jernbanen.dk/) is a comprehensive reference for knowledge about classes of locomotives and the history of individual locomotives in DSB and private operators. 
 - [**Danish DSB rolling stock classification**](https://www.farallon.dk/dokuwiki/doku.php?id=jernbaner:litra) from 1893 until today explained. 
@@ -15,6 +20,7 @@ All references in Swedish unless otherwise specified.
 - [**Swedish MJ WIKI**](https://www.svenskmjwiki.se/Index) is a site filled with knowledge of model railway construction and operation.
 - [**Swedish MJ Forum**](https://www.svensktmjforum.se/forum/index.php) is where model railways are discussed. Requires a user account.
 - [**Swedish Module Forum**](https://www.modulsyd.se/forum) is where building and operating modules are discussed. Full access requires a user account.
+- [**UIC reclassification 1968**](https://www.skaj.se/medlemmar/historiskt/uicmarkning/) is a cross reference between old and current classification of Swedish freight cars.
 ## Norway
 All references in Norwegian unless otherwise specified.
 - [**Semaforen**](https://sando.co/) is a private site with historic information about railways in Norway.
