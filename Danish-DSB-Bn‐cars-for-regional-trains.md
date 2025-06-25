@@ -68,7 +68,9 @@ The class labelling for individual cars has been changed during the years. Some 
 - **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 ## Operations on Specific Lines
 ### The Coastal Line
-*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only one having 1st class **An** cars. Before the electrification
+*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only one having 1st class **An** cars. 
+
+Before the electrification, **Bn**-trains traction were diesel locomotives **MX**, **MY**, **MZ** and later also **ME**. After electrification in 1986, DSB's first electric locomotives class **EA** replaced the diesel locomotives.
 ### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
