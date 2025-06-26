@@ -99,6 +99,7 @@ Retired DSB **Bn** stock were getting a second life at some private operators:
 - During 1992-1993, **OHJ** (Odsherreds Jernbane) purchased five **Bn** cars and one scrapped **ADns** control car from DSB. One **Bn** car was rebuilt to **Bns**, using the front part of the **ADns** control car. Of the remaning four **Bn** cars, two were rebuilt with flex room and reclassified to **BDn** and were used until 2007, and the other two was newer used and scrapped in 2000.
 - In 1993, **HFHJ** (Fredriksvørksbanen) purchased three **Bn** cars. Only once came in operation until 1997, and after that rented by **LJ** (Lollandsbanen) until 2001. The other two **Bn** cars were scrapped in 1998.
 - In 1993, **LJ** (Lollandsbanen) purchased five **Bn** cars, which never were used. Three were further sold to a veteran railway in 1995, the two remaning were scrapped in 2000.
+- **SL** (Storstockholms Lokaltrafik), suffered from a shortage of cars in the early 2000s and in 2001 rented 14 **Bn** cars for reinforcement traffic together with **Rc** locomotives. The cars were purchased from DSB in 2002 together with four additional cars. They were used in SL's traffic until June 2003 and were then scrapped after being idle for a while.
 
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
