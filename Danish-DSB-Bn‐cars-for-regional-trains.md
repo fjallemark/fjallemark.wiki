@@ -96,7 +96,8 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 
 ### Private Operators
 Retired **Bn** stock were getting a second life at some private operators:
-- During 1992-1993, **OHJ** purchased five **Bn** cars and one scrapped **ADns** control car from DSB. One **Bn** car was rebuilt to **Bns**, using the front part of the **ADns** control car. Of the remaning four **Bn** cars, two were rebuilt with flex room and reclassified to **BDn** and were used until 2007, and the other two was newer used and scrapped in 2000.
+- During 1992-1993, **OHJ** (Odsherreds Jernbane) purchased five **Bn** cars and one scrapped **ADns** control car from DSB. One **Bn** car was rebuilt to **Bns**, using the front part of the **ADns** control car. Of the remaning four **Bn** cars, two were rebuilt with flex room and reclassified to **BDn** and were used until 2007, and the other two was newer used and scrapped in 2000.
+- In 1993, **HFHJ** (Fredriksvørksbanen) purchased three **Bn** cars. Only once came in operation until 1997, and after that rented by **LJ** (Lollandsbanen) until 2001. The other two **Bn** cars were scrapped in 1998.
 
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
