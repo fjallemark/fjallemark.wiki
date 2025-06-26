@@ -65,12 +65,12 @@ The **Bns** control cars were initially of two types, with slight different inte
 - **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989 for the Great Belt tunnel, and then rebuilt again 1990 to **ADns-e**.
 - **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with 1st class compartments only plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ADns-e** in operation 1990-2010. These were three **ADns** rebuilt 1993 for with ZWS for remote control of electric locomotives.
+- **ADns-e** in operation until 2010. These were three **ADns** rebuilt 1993 for with ZWS for remote control of electric locomotives.
 ## Operations on Specific Lines
 ### The Coastal Line
-*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only one having 1st class **An** cars. 
+*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only regional line having 1st class **An** cars. 
 
-Before the electrification, **Bn**-trains traction were diesel locomotives **MX**, **MY**, **MZ** and later also **ME**. After electrification in 1986, DSB's first electric locomotives class **EA** replaced the diesel locomotives.
+Before the electrification, **Bn**-trains traction were diesel locomotives **MX**, **MY**, **MZ** and later also **ME**. After electrification in 1986, DSB's first electric locomotives class **EA** replaced the diesel locomotives. **EA**-traction required control cars to be rebuilt with ZWS for remote control of electric locomotives.
 ### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
