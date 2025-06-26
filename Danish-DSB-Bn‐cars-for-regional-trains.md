@@ -55,17 +55,17 @@ The class labelling for individual cars has been changed during the years. Some 
 - **Bnz** was a single car that was temporary reclassified 1988-1990 as reserve for reserve express train.
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
 ### Control cars
-The **Bns** control cars were initially of two types, with slight different interior and seating.
-- **Bns** type 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
-- **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
+The **Bns** control cars were initially of two types, with slight different interior and seating. They were later rebuilt with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **Bns** type 1 in operation 1972-1990. From around 1990 many control cars were rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
+- **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars were reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
 - **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
 - **Bns-e** were 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
 - **ABns** in operation 1989-2003. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989, and then rebuilt again 1990 to **ADns-e**.
-- **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
+- **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989 for the Great Belt tunnel, and then rebuilt again 1990 to **ADns-e**.
+- **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ADns-e** in operation 1990-2010. These were rebuilt from mainly **Bns-e**, **ABns** or **ADns** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers. Also equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. 
 ## Operations on Specific Lines
 ### The Coastal Line
 *Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only one having 1st class **An** cars. 
