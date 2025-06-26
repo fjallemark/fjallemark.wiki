@@ -39,7 +39,8 @@ The class labelling for individual cars has been changed during the years. Some 
 - **z** = special use.
 
 ### Passenger cars
-- **Bn** in operation 1971-1995. A total of 267 cars  were delivered until 1983. From 1990 some cars where scrapped or sold. 1995 many cars where reclassed to **Bn-o** (not to be confused with **Bno**).
+A total of 267 **Bn** cars  were delivered until 1983. From 1990 cars began to be retired, sold or scrapped..
+- **Bn** in operation 1971-2010. 1995 many cars where reclassed to **Bn-o** (not to be confused with **Bno**).
 - **Ban** was a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
 - **BDan** were 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
 - **BDn** were 14 cars rebuilt from **Bn** with flex space in the center compartment for bicycles and strollers. 
