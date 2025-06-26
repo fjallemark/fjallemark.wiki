@@ -8,20 +8,20 @@ The *Internal Train Control* (ITC) system, which was also used on DSB diesel loc
 The **Bn** stock started to be phased out in the beginning of the 90's. Some cars were sold to other Danish and Swedish private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars were foiled i blue and was taken out of operation in 2010.
 
 ## Some highlights
-- 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
-- 1971 where DSB new design applied from carriage 725. Previous delivered cars where eventually repainted.
-- 1972 Scandia in Randers delivers the first **Bns** control car.
-- 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
-- 1975 where older cars retrofitted with electrical heating. 
-- 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
-- 1987 were the maintenance facilities be in Kalundborg and in Nykøbing Sjælland, which affected car classification.
-- 1989 where door handles started to have a white background.
-- 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
-- 1995 cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
-- 2004 were several retired cars were shipped to Iran.
-- 2006 remaining cars where foiled i blue.
-- 2010 was last year with **Bn**-family of cars in regular operation.
-- 2011 was scrapping completed.
+- 1971: Scandia in Randers starts delivery of the **Bn**-family of cars.
+- 1971: DSB new design were applied from carriage number 725. Previous delivered cars where eventually repainted.
+- 1972: Scandia in Randers delivers the first **Bns** control car.
+- 1974: Ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
+- 1975: Older cars were retrofitted with electrical heating. 
+- 1985: Start of rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
+- 1987: Maintenance facilities opened in Kalundborg and in Nykøbing Sjælland, which affected car classification.
+- 1989: Door handles started to have a white background.
+- 1991: Start of rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
+- 1995: Cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
+- 2004: Several cars were retired and shipped Iran.
+- 2006: Remaining cars where foiled i blue. During a transition period there was a mix of red an blue cars in trains.
+- 2010: Last year with **Bn** stock in regular operation.
+- 2011: Scrapping was completed.
 
 ## Classes
 The class labelling for individual cars has been changed during the years. Some changes are visually noticeable, while other are internal technical modifications. The main class A is first class and B is second class. D is used for cars with flex room compartment. Subclasses are:
