@@ -79,7 +79,7 @@ Before the electrification, **Bn**-trains traction were diesel locomotives **MX*
 
 ### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
-After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
+From 1974, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
 
 In January 1978, class **Mo** was retired and replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
 
