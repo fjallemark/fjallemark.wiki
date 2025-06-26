@@ -85,6 +85,10 @@ In January 1978, class **Mo** was replaced by **MX**, and the trains became larg
 
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
+### North West Line
+*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
+### The West Line
+Is the main double track line (Copenhagen) - Ringsted - Slagelse - Korsør. 
 ### The South Line
 Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
 
@@ -95,9 +99,6 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 
 Regular operation with **Bn** stock ended in 1997, and was fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
-
-### North West Line
-*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 
 ### Private Operators
 Retired DSB **Bn** stock were getting a second life at some private operators:
