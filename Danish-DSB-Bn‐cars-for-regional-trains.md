@@ -73,7 +73,7 @@ At total of 68 **Bns** control cars were delivered between 1972 and 1983. The **
 In reality, all lines on Zealand gradually received trains with **Bn** cars as the regional train system was expanded and the class **Mo** trains could be phased out.
 
 ### The Coastal Line
-*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only regional line having 1st class **An** cars. In some DSB documentation suggests that the **An** car was placed closes to the locomotive, and that locomotives were in front in the direction towards Copenhagen.
+*Kystbanen* between Elsinore and Copenhagen had **Bn** stock alt least from 1973. This line was also the only regional line having 1st class **An** cars. In some DSB documentation suggests that the **An** car was placed closes to the locomotive, and that locomotives were in front in the direction towards Copenhagen.
 
 Before the electrification, **Bn**-trains traction were diesel locomotives **MX**, **MY**, **MZ** and later also **ME**. After electrification in 1986, DSB's first electric locomotives class **EA** replaced the diesel locomotives. **EA**-traction required control cars to be rebuilt with ZWS for remote control of electric locomotives.
 
@@ -81,12 +81,12 @@ Before the electrification, **Bn**-trains traction were diesel locomotives **MX*
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
 
-In January 1978, class **Mo** was replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
+In January 1978, class **Mo** was retired and replaced by **MX**, and the trains became larger. **Bn-Bn-Bn-Bns** and from about 1982, some trains ran with four Bn and a Bns. During this time, there was often a shortage of MX, so MY was regularly used. Outside rush hours, MX and one or two **Bn** and a **Bns** were sufficient.
 
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
 ### North West Line
-*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
+*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. From 1974, some regional trains with **Bn** stock operated between Nivå and Holbæk-Kalundborg. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 ### The West Line
 Is the main double track line (Copenhagen) - Ringsted - Slagelse - Korsør. 
 ### The South Line
