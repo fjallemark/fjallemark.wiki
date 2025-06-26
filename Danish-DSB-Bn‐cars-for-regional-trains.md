@@ -87,10 +87,16 @@ The last years in 87-89 it was only **Bns-d**. It was the last place with regula
 
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. From 1974, some regional trains with **Bn** stock operated between Nivå and Holbæk-Kalundborg. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
+
 ### The West Line
 Is the main double track line (Copenhagen) - Ringsted - Slagelse - Korsør. 
+
+From 1974, **Bn** stock was used in regional trains (Nivå -) Copenhagen - Ringsted - Slagelse, and extended to Korsør in 1991.
+
 ### The South Line
-Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
+Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). 
+
+In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
 
 Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
 
