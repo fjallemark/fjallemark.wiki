@@ -94,6 +94,10 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 
+### Private Operators
+Retired **Bn** stock were getting a second life at some private operators:
+- During 1992-1993, **OHJ** purchased five **Bn** cars and one scrapped **ADns** control car from DSB. One **Bn** car was rebuilt to **Bns**, using the front part of the **ADns** control car. Of the remaning four **Bn** cars, two were rebuilt with flex room and reclassified to **BDn** and were used until 2007, and the other two was newer used and scrapped in 2000.
+
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
 - Examples of train compositions with some trains with **Bn** cars: 
