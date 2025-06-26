@@ -1,4 +1,4 @@
-From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Zealand, but also in some intercity trains.
+From 1971 to 2010, these cars were used mainly in DSB regional trains on Zealand, but also in some intercity trains.
 In most of the local and regional trains *control cars* were used in push-pull trains. 
 
 The **Bn** stock was initially steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
@@ -88,11 +88,13 @@ The last years in 87-89 it was only **Bns-d**. It was the last place with regula
 ### The South Line
 Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
 
+Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
+
 ### The Little South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
+
 Regular operation with **Bn** stock ended in 1997, which was then fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
-Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
 
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
@@ -100,8 +102,8 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 ### Private Operators
 Retired DSB **Bn** stock were getting a second life at some private operators:
 - During 1992-1993, **OHJ** (Odsherreds Jernbane) purchased five **Bn** cars and one scrapped **ADns** control car from DSB. One **Bn** car was rebuilt to **Bns**, using the front part of the **ADns** control car. Of the remaning four **Bn** cars, two were rebuilt with flex room and reclassified to **BDn** and were used until 2007, and the other two was newer used and scrapped in 2000.
-- In 1993, **HFHJ** (Fredriksvørksbanen) purchased three **Bn** cars. Only once came in operation until 1997, and after that rented by **LJ** (Lollandsbanen) until 2001. The other two **Bn** cars were scrapped in 1998.
-- In 1993, **LJ** (Lollandsbanen) purchased five **Bn** cars, which never were used. Three were further sold to a veteran railway in 1995, the two remaning were scrapped in 2000.
+- In 1993, **HFHJ** (Fredriksværksbanen) purchased three **Bn** cars. Only one came in operation until 1997, and after that rented by **LJ** (Lollandsbanen) until 2001. The other two **Bn** cars were scrapped in 1998.
+- In 1993, **LJ** (Lollandsbanen) purchased five **Bn** cars, all which never were used. Three were sold to a veteran railway in 1995, the two remaning were scrapped in 2000.
 - **SL** (Storstockholms Lokaltrafik), suffered from a shortage of cars in the early 2000s and in 2001 rented 14 **Bn** cars for reinforcement traffic together with **Rc** locomotives. The cars were purchased from DSB in 2002 together with four additional cars. They were used in SL's traffic until June 2003 and were then scrapped after being idle for a while.
 
 ## Further reading
