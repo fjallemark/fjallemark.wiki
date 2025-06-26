@@ -86,8 +86,11 @@ In January 1978, class **Mo** was replaced by **MX**, and the trains became larg
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
 ### The South Line
+Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
+
+### The Little South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
-Regular operation with **Bn** stock ended in 1997, which was then replaced by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
+Regular operation with **Bn** stock ended in 1997, which was then fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
 Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
 
