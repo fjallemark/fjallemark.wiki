@@ -86,16 +86,16 @@ In January 1978, class **Mo** was retired and replaced by **MX**, and the trains
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
 ### North West Line
-*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. From 1974, some regional trains with **Bn** stock operated between Nivå and Holbæk-Kalundborg. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
+*Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. 
+From 1974, some regional trains with **Bn** stock operated between Nivå and Holbæk-Kalundborg. 
+From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 
 ### The West Line
 Is the main double track line (Copenhagen) - Ringsted - Slagelse - Korsør. 
-
 From 1974, **Bn** stock was used in regional trains (Nivå -) Copenhagen - Ringsted - Slagelse, and extended to Korsør in 1991.
 
 ### The South Line
 Is the main double track line (Copenhagen) - Ringsted - Næstved - Nykøbing F (- Rødby/Gedser). 
-
 In 1974, regional trains were introduced with hourly service with (but not exclusively) *Bn* stock between Copenhagen and Næstved, from 1982 extended to Nykøbing F.
 
 Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
@@ -104,7 +104,6 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
 
 Regular operation with **Bn** stock ended in 1997, and was fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
-
 
 ### Private Operators
 Retired DSB **Bn** stock were getting a second life at some private operators:
