@@ -57,8 +57,8 @@ A total of 267 **Bn** cars  were delivered until 1983. From 1990 cars began to b
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
 
 ### Control cars
-At total of 68 **Bns** contro cars were delivered between 1972 and 1983. The **Bns** control cars were initially of two types, with slight different interior and seating. They were later rebuilt with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **Bns** type 1 in operation 1972-1990. From around 1990 many control cars were rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
+At total of 68 **Bns** control cars were delivered between 1972 and 1983. The **Bns** control cars were initially of two types, with slight different interior and seating. They were later rebuilt with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **Bns** type 1 in operation 1972-1990. From around 1990 all control cars, except a few that were scrapped due to incidents, were rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars were reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
 - **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
