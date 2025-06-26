@@ -63,8 +63,8 @@ At total of 68 **Bns** control cars were delivered between 1972 and 1983. The **
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
 - **Bns-d** was a reclassification of **Bns** control cars with electrical and steam heating. Rebuild 1989-1990 to to **ABns** or **ADns**.
 - **Bns-e** were 16 **Bns** control cars equipped with ZWS (Zeitmultiplexe Wendezug Steuerung) for operation with EA locomotives. No door and rubber bead in the front.
-- **ABns** in operation 1989-2003. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
-- **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989 for the Great Belt tunnel, and then rebuilt again 1990 to **ADns-e**.
+- **ABns** in operation 1989-2006. These were rebuilt from **Bns** control cars, with both 1 and 2'class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+- **ABns-e** was a temporary class for three **Bns** control cars rebuilt in 1989 for control car with ZWS for remote control of electric locomotives, and then rebuilt again 1990 to **ADns-e**.
 - **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with 1st class compartments only plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns-e** in operation until 2010. These were three **ADns** rebuilt 1993 for with ZWS for remote control of electric locomotives.
