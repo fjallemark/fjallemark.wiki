@@ -1,11 +1,11 @@
 From 1971 to 2010, these cars were used mainly in DSB local and regional trains on Zealand, but also in some intercity trains.
 In most of the local and regional trains *control cars* were used in push-pull trains. 
 
-The cars were initially steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
+The **Bn** stock was initially steam-heated, but the conversion to electric train heating was already planned and took place in the mid-1980s.
 
-The Internal Train Control (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted for trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the "time-multiplexed push-pull train control" (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
+The *Internal Train Control* (ITC) system, which was also used on DSB diesel locomotives, was chosen for push-pull control. A number of cars were adapted for trains pulled by class MO diesel cars. From 1986, with the introduction of the DSB electric locomotives of the EA series, the *time-multiplexed push-pull train control* (ZWS) was added. Some cars were adapted to be used in the Great Belt tunnel.
 
-The cars started to be phased out in the beginning of the 90's. Some where sold to other Danish and Swedish private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars where foiled i blue and was taken out of operation in 2010.
+The **Bn** stock started to be phased out in the beginning of the 90's. Some cars were sold to other Danish and Swedish private operators, a lot of them ended in Iran, and of course many of them where scrapped. Starting in 2006 the remaning cars were foiled i blue and was taken out of operation in 2010.
 
 ## Some highlights
 - 1971 Scandia in Randers starts delivery of the **Bn**-family of cars.
@@ -14,8 +14,7 @@ The cars started to be phased out in the beginning of the 90's. Some where sold 
 - 1974 where ten cars delivered to run push-pull trains with the diesel car **MO** on the Fredriksund line.
 - 1975 where older cars retrofitted with electrical heating. 
 - 1985 started rebuilding **Bns** control cars to run in push-pull with **EA** locomotive using ZWS equipment.
-- 1987 werw the maintenance facilities be in Kalundborg and in Nykøbing Sjælland, which affected car classification.
-Subscript v for maintenance in Kalundborg disappeared around 1991.
+- 1987 were the maintenance facilities be in Kalundborg and in Nykøbing Sjælland, which affected car classification.
 - 1989 where door handles started to have a white background.
 - 1991 started rebuilding of **An** and **Bns** to move 1'class compartment to control cars **ABns** and **ADns**.
 - 1995 cars began to be adapted with emergency brake override for driving in the Great Belt Tunnel, opened in 1997.
@@ -34,7 +33,7 @@ The class labelling for individual cars has been changed during the years. Some 
 - **o** = Bn with Mo remote control cabling A+B on the Frederikssund line 1974-78.
 - **-o** = emergency brake override for cars from 1995, required for the Great Belt tunnel.
 - **s** = control car.
-- **-v** = from 1987 for cars that had maintenance in Kalundborg, 
+- **-v** = from 1987 for cars that had maintenance in Kalundborg to about 1991, see below.
 - **-v** = from 1991 cars who went through renovation program 2 for **Bn** cars 1991-1993.
 - **-x** = special equipment.
 - **z** = special use.
@@ -80,7 +79,10 @@ In January 1978, class **Mo** was replaced by **MX**, and the trains became larg
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
 ### The South Line
-*Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** in rush hour trains. These trains ran up to about 1990.
+*Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** 
+Regular operation with **Bn** stock ended in 1997, which was then replaced by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
+
+Throughout the 90s, the formations were not always stylish trains with only Bn and a steering car. In particular, the trains on the Sydbanen usually consisted of a number of side-aisle cars + Bn + steering car. The side-aisle cars were initially of course B-cars, but later Ba and Bab were also added until all these cars were scrapped. This has probably also been the case before the 90s, but perhaps others can tell more about that.
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
 ## Further reading
