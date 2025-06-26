@@ -68,7 +68,10 @@ At total of 68 **Bns** control cars were delivered between 1972 and 1983. The **
 - **ADns** type 1 in operation 1990-1998. These were rebuilt from **Bns** control cars, with 1st class compartments only plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns** type 2 in operation 1990-1993. These were rebuilt from mainly **Bns-d** control cars, with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **ADns-e** in operation until 2010. These were three **ADns** rebuilt 1993 for with ZWS for remote control of electric locomotives.
+
 ## Operations on Specific Lines
+In reality, all lines on Zealand gradually received trains with **Bn** cars as the regional train system was expanded and the class **Mo** trains could be phased out.
+
 ### The Coastal Line
 *Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only regional line having 1st class **An** cars. In some DSB documentation suggests that the **An** car was placed closes to the locomotive, and that locomotives were in front in the direction towards Copenhagen.
 
@@ -86,9 +89,11 @@ The last years in 87-89 it was only **Bns-d**. It was the last place with regula
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
 Regular operation with **Bn** stock ended in 1997, which was then replaced by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
-Throughout the 90s, the formations were not always stylish trains with only Bn and a steering car. In particular, the trains on the Sydbanen usually consisted of a number of side-aisle cars + Bn + steering car. The side-aisle cars were initially of course B-cars, but later Ba and Bab were also added until all these cars were scrapped. This has probably also been the case before the 90s, but perhaps others can tell more about that.
+Throughout the 90s, the formations were not always stylish trains with only **Bn** cars and a control car. In particular, the trains on the South Line usually consisted of a number of side-aisle cars, **Bn**, and a control car. The side-aisle cars were initially of course **B**-cars, but later **Ba** and **Bab** were also added until all these cars were scrapped.
+
 ### North West Line
 *Nordvestbanen* is the line between Copenhagen and Kalundborg via Holbæk. **Bn** cars were used when they become available. From 1987 tom 1991, some **Bn** cars were maintained in Kalundborg. From 1991 **Bn**-trains was replaced with **IC3**.
+
 ## Further reading
 - Details about each car at [jernbanen.dk](https://www.jernbanen.dk/dsb_pvogn.php?Aar=1966&litra=Bn&typenr=).
 - Examples of train compositions with some trains with **Bn** cars: 
