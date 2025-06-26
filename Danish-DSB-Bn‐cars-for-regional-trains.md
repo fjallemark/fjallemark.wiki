@@ -70,9 +70,10 @@ At total of 68 **Bns** control cars were delivered between 1972 and 1983. The **
 - **ADns-e** in operation until 2010. These were three **ADns** rebuilt 1993 for with ZWS for remote control of electric locomotives.
 ## Operations on Specific Lines
 ### The Coastal Line
-*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only regional line having 1st class **An** cars. 
+*Kystbanen* between Elsinore and Copenhagen had **Bn** when they could be deployed. This line was also the only regional line having 1st class **An** cars. In some DSB documentation suggests that the **An** car was placed closes to the locomotive, and that locomotives were in front in the direction towards Copenhagen.
 
 Before the electrification, **Bn**-trains traction were diesel locomotives **MX**, **MY**, **MZ** and later also **ME**. After electrification in 1986, DSB's first electric locomotives class **EA** replaced the diesel locomotives. **EA**-traction required control cars to be rebuilt with ZWS for remote control of electric locomotives.
+
 ### The Fredriksund Line
 Until December 1975, the arrangement was typically **Mo-Cll-Cll-Mo** on weekdays except Saturdays. On weekends, one **Cll** carriage was used between the **Mo**'s. There was also longer trains consisting of **Mo-Cll-Cll-Cll-Mo**.
 After that, the **Cll** carriages were replaced with **Bno** carriages, but the trains were still arranged according to the above principle.
@@ -82,7 +83,7 @@ In January 1978, class **Mo** was replaced by **MX**, and the trains became larg
 The last years in 87-89 it was only **Bns-d**. It was the last place with regular steam heating at DSB. The **MX**, **Bn-d**, and **Bns-d** operation was replaced by S-train from May 27th 1989.
 
 ### The South Line
-*Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns** 
+*Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
 Regular operation with **Bn** stock ended in 1997, which was then replaced by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
 Throughout the 90s, the formations were not always stylish trains with only Bn and a steering car. In particular, the trains on the Sydbanen usually consisted of a number of side-aisle cars + Bn + steering car. The side-aisle cars were initially of course B-cars, but later Ba and Bab were also added until all these cars were scrapped. This has probably also been the case before the 90s, but perhaps others can tell more about that.
