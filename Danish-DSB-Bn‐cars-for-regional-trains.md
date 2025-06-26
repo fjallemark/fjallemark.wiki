@@ -55,8 +55,9 @@ A total of 267 **Bn** cars  were delivered until 1983. From 1990 cars began to b
 - **Bn-x** were two **Bn**-cars rebuild 1991 with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants. Retired in 1997.
 - **Bnz** was a single car that was temporary reclassified 1988-1990 as reserve for reserve express train.
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
+
 ### Control cars
-The **Bns** control cars were initially of two types, with slight different interior and seating. They were later rebuilt with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
+At total of 68 **Bns** contro cars were delivered between 1972 and 1983. The **Bns** control cars were initially of two types, with slight different interior and seating. They were later rebuilt with 1st class compartments plus flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** type 1 in operation 1972-1990. From around 1990 many control cars were rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars were reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
