@@ -93,7 +93,7 @@ Throughout the 90s, the formations were not always stylish trains with only **Bn
 ### The Little South Line
 *Lille Syd* is the line between Roskilde and Næstved via Køge. As soon as **Bn** material could be deployed, it became standard on Lille Syd with a **MX**, **MY** and later **ME** and a couple of **Bn** and a **Bns**.
 
-Regular operation with **Bn** stock ended in 1997, which was then fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
+Regular operation with **Bn** stock ended in 1997, and was fully taken over by **MR** diesel cars. In rush hour **Bn** stock was still used on weekdays in the morning and afternoon. Rush hour trains on Lille Syd with **Bn** stock ran for the last time in 2009.
 
 
 ### North West Line
