@@ -39,22 +39,23 @@ The class labelling for individual cars has been changed during the years. Some 
 - **z** = special use.
 
 ### Passenger cars
-- **Bn** in operation 1971-1995. A total of 267 carriages were delivered until 1983. From 1990 some carriages where scrapped or sold. 1995 many carriages where reclassed to **Bn-o** (not to be confused with **Bno**)
-- **Ban** where a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
-- **BDan** where 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
+- **Bn** in operation 1971-1995. A total of 267 cars  were delivered until 1983. From 1990 some cars where scrapped or sold. 1995 many cars where reclassed to **Bn-o** (not to be confused with **Bno**).
+- **Ban** was a temporary classification during 1991 when **An** cars where rebuild to **BDan**.
+- **BDan** were 14 cars rebuild from **An** to 2'class with flex room with space for bicycles and strollers.
 - **BDn** were 14 cars rebuilt from **Bn** with flex space in the center compartment for bicycles and strollers. 
 - **BDn-o** were four cars with emergency brake override for driving in the Great Belt Tunnel and flex space in the center compartment for bicycles and strollers. Rebuilt from **Bn-o** around 1992 and reclassified to **Bn-o** around 2003.
 - **Bno** were 10 carriages in operation 1974-1978 having A/B control wiring for use in MO trains on the Frederikssund Line with formation **Mo-Bno-Bno-Mo** From 1984 reclassed to **Bn**.
 - **Bn-d** was a reclassification 1986 of **Bn**-cars with both electrical and steam heating. From 1987 reclassed back to **Bn**.
-- **Bn-i** and **Bn-oi** where used from 1999 to indicate cars with only non-smoking compartments.
+- **Bn-i** and **Bn-oi** were used from 1999 to indicate cars with only non-smoking compartments.
 - **Bn-n** was used 1987-1991 denoting that the cars were maintained in Nykøbing F. These cars also had the Nykøbing F city coat of arms labelled beside one door.
 - **Bn-o** and **Bn-oi** in operation 1995-2010. 166 **Bn** carriages where adapted with emergency brake override for driving in the Great Belt Tunnel.
 - **Bn-v** was used 1987-1991 denoting that the cars were maintained in Kalundborg. These cars also had the Kalundborg city coat of arms labelled beside one door. These cars where reclassed back to **Bn** in 1991.
-- **Bn-v** was a reclassification during 1991-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars where reclassed back to **Bn**.
-- **Bn-x** where two **Bn**-cars rebuild 1991 with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants. Retired in 1997.
+- **Bn-v** was a reclassification during 1991-1993 of **Bn** cars that have undergone a renovation program 2. Later during the 90's, the cars were reclassed back to **Bn**.
+- **Bn-x** were two **Bn**-cars rebuild 1991 with children's compartment and special outside decorations. Used on weekend IC trains with DSB staff as child attendants. Retired in 1997.
 - **Bnz** was a single car that was temporary reclassified 1988-1990 as reserve for reserve express train.
 - **An** where 14 1st class cars used 1972-1991 primarily on the Coastal line. These cars were rebuilt 1991 to 2nd class with , initially classified as **Ban** but later same year reclassified to **BDan** indicating flex room space for bicycles and strollers.
 ### Control cars
+The **Bns** control cars were initially of two types, with slight different interior and seating.
 - **Bns** type 1 in operation 1972-1990. From around 1990 many control cars where rebuilt to **ABns** or **ADns** with first class compartment and flex room with 10 folding seats and space for bicycles and strollers.
 - **Bns** type 2 in operation 1976-1989. From 1985 most of these control cars where reclassed to **Bns-d** or **Bns-e**. Some of them was rebuilt to **ABns**.
 - **Bnsz** was a temporary reclassification 1987-1989 of a single control card 537 as reserve for reserve express train.
