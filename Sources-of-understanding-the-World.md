@@ -6,6 +6,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**Cyrus Janssen**](https://www.youtube.com/@CyrusJanssen) is a geopolitical analyst, investor, speaker, and social media influencer from USA.
 - [**Daniel Davies**](https://www.youtube.com/@DanielDavisDeepDive) is analysing war, national security, politics & foreign policy. Covering breaking news with different guest expert commentary and analysis.
 - [**Danny Haiphong**](https://www.youtube.com/@geopoliticshaiphong) produce videos on the geopolitical shifts shaping the world around us, and often with guest.
+- [**Democracy at Work**](https://www.youtube.com/@democracyatwrk) analyses capitalism critically as a systemic problem and advocates for democratizing workplaces as part of a systemic solution..
 - [**Dialogue Works**](https://www.youtube.com/@dialogueworks01) with Nima R. Alkhorsid from Brasilia and guests. He believe there’s nothing more unstoppable than when people come together.
 - [**The Duran**](https://www.youtube.com/theduran) by Alexander Mercouris and Alex Christoforou. Currently most about conflicts in Ukraine, Syria, Israel, and Syria.
 - [**George Galloway**](https://www.youtube.com/@GeorgeGallowayOfficial) is a UK Parliamentarian that likes straight talking, straight forward often with an interviewed guest.
@@ -24,6 +25,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - **Adrien Bocquet** is a former French soldier turned Russian war reporter and [witness the Butcha massacre](https://newkontinent.org/french-veterans-un-testimony-challenges-bucha-massacre-narrative-amid-claims-of-ukrainian-false-flag/).
 - **Ivan Katchaovski** is a Ukrainian-Canadian political scientist at the University of Ottawa.  For years, he marshalled [overwhelming evidence](https://thegrayzone.com/2023/03/12/academic-journal-maidan-massacre/) demonstrating that the snipers were not affiliated with Yanukovych’s government, but pro-Maidan operatives firing from protester-occupied buildings.
 - [**Larry C. Johnson**](https://sonar21.com/about/) is a former CIA officer and intelligence analyst that is a frequent guest in some of the above YouTube-channels.
+- [**Richard D. Wolff**](https://www.rdwolff.com/) is a lifelong professor of economics, a well-known critic of contemporary capitalism and the leading proponent of an alternative economic system based on Worker Self-Directed Enterprises. 
 
 
 
