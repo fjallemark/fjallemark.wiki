@@ -2,6 +2,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 
 ## Conflicts
 ### YouTubers
+- [**Conversations Among the Ruins**](https://www.youtube.com/@among_the_ruins):  My father Peter Erickson got a brilliant mind, but he keeps it hidden away in the backwoods of Tennessee. Every Monday, Wednesday, and Friday I sit down for an hour with my old man and ask him what the hell is going on in the world. 
 - [**Daniel Davies**](https://www.youtube.com/@DanielDavisDeepDive) is analysing war, national security, politics & foreign policy. Covering breaking news with different guest expert commentary and analysis.
 - [**Dialogue Works**](https://www.youtube.com/@dialogueworks01) with Nima R. Alkhorsid from Brasilia and guests. He believe there’s nothing more unstoppable than when people come together.
 - [**The Duran**](https://www.youtube.com/theduran) by Alexander Mercouris and Alex Christoforou. Currently most about conflicts in Ukraine, Syria, Israel, and Syria.
