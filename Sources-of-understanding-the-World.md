@@ -3,6 +3,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 ## Conflicts
 ### YouTubers
 - [**Conversations Among the Ruins**](https://www.youtube.com/@among_the_ruins):  My father Peter Erickson got a brilliant mind, but he keeps it hidden away in the backwoods of Tennessee. Every Monday, Wednesday, and Friday I sit down for an hour with my old man and ask him what the hell is going on in the world. 
+- [**Cyrus Janssen**](https://www.youtube.com/@CyrusJanssen) is a geopolitical analyst, investor, speaker, and social media influencer from USA.
 - [**Daniel Davies**](https://www.youtube.com/@DanielDavisDeepDive) is analysing war, national security, politics & foreign policy. Covering breaking news with different guest expert commentary and analysis.
 - [**Dialogue Works**](https://www.youtube.com/@dialogueworks01) with Nima R. Alkhorsid from Brasilia and guests. He believe there’s nothing more unstoppable than when people come together.
 - [**The Duran**](https://www.youtube.com/theduran) by Alexander Mercouris and Alex Christoforou. Currently most about conflicts in Ukraine, Syria, Israel, and Syria.
@@ -12,6 +13,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**Military Summary**](https://www.youtube.com/@militarysummary) provides objective information about the military conflict between Ukraine and the Russian Federation. His channel have guest from all over the world.
 - [**Neutrality Studies**](https://www.youtube.com/@neutralitystudies) with Pascal Lottaz, an Associate Professor at Kyoto University in Japan, dedicated to peace and world affairs.
 - [**Sebastian Sas**](https://www.youtube.com/@Sebastian_Sas) is quite succesful in deconstructing main stream narratives, often with an humoristic and ironic twist.
+- [**Syriana Analysis**](https://www.youtube.com/@SyrianaAnalysis) s an independent political commentary channel managed by award-winning journalist Kevork Almassian. 
 - [**Vladimir Borovkin**](https://www.youtube.com/@vladimirbrovkin4052) is devoted to history and contemporary politics focusing on Russia, Russian American relations, Soviet- and European History.
 
 
