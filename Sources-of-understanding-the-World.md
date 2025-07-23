@@ -5,6 +5,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**Conversations Among the Ruins**](https://www.youtube.com/@among_the_ruins):  My father Peter Erickson got a brilliant mind, but he keeps it hidden away in the backwoods of Tennessee. Every Monday, Wednesday, and Friday I sit down for an hour with my old man and ask him what the hell is going on in the world. 
 - [**Cyrus Janssen**](https://www.youtube.com/@CyrusJanssen) is a geopolitical analyst, investor, speaker, and social media influencer from USA.
 - [**Daniel Davies**](https://www.youtube.com/@DanielDavisDeepDive) is analysing war, national security, politics & foreign policy. Covering breaking news with different guest expert commentary and analysis.
+- [**Danny Haiphong**](https://www.youtube.com/@geopoliticshaiphong) produce videos on the geopolitical shifts shaping the world around us, and often with guest.
 - [**Dialogue Works**](https://www.youtube.com/@dialogueworks01) with Nima R. Alkhorsid from Brasilia and guests. He believe there’s nothing more unstoppable than when people come together.
 - [**The Duran**](https://www.youtube.com/theduran) by Alexander Mercouris and Alex Christoforou. Currently most about conflicts in Ukraine, Syria, Israel, and Syria.
 - [**George Galloway**](https://www.youtube.com/@GeorgeGallowayOfficial) is a UK Parliamentarian that likes straight talking, straight forward often with an interviewed guest.
