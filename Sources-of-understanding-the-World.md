@@ -4,8 +4,10 @@ I'm interested in world politics. Here are a collection of references, besides m
 ### YouTubers
 - [Daniel Davies](https://www.youtube.com/@DanielDavisDeepDive) is analysing war, national security, politics & foreign policy. Covering breaking news with different guest expert commentary and analysis.
 - [**The Duran**](https://www.youtube.com/theduran) by Alexander Mercouris and Alex Christoforou. Currently most about conflicts in Ukraine, Syria, Israel, and Syria.
-- [Sebastian Sas](https://www.youtube.com/@Sebastian_Sas) is quite succesful in deconstructing main stream narratives, often with an humoristic and ironic twist.
+- [Glenn Diesen](https://www.youtube.com/@GDiesen1) is a Norwegian professor of Russian international affairs, with focus on geoeconomics, conservatism and the Greater Eurasia Initiative.
 - [Military Summary](https://www.youtube.com/@militarysummary) provides objective information about the military conflict between Ukraine and the Russian Federation.
+- [Sebastian Sas](https://www.youtube.com/@Sebastian_Sas) is quite succesful in deconstructing main stream narratives, often with an humoristic and ironic twist.
+- [Vladimir Borovkin](https://www.youtube.com/@vladimirbrovkin4052) is devoted to history and contemporary politics focusing on Russia, Russian American relations, Soviet- and European History.
 
 
 
