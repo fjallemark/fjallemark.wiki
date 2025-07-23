@@ -19,7 +19,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**World Affairs in Context**](https://www.youtube.com/@lenapetrova) with Lena Petrova on World Affairs in Context, focusing on the recent developments related to international relations, geopolitical analysis, economics, and finance. 
 
 ## People
-
+- **Adrien Bocquet** is a former French soldier turned Russian war reporter and [witness the Butcha massacre](https://newkontinent.org/french-veterans-un-testimony-challenges-bucha-massacre-narrative-amid-claims-of-ukrainian-false-flag/).
 - **Ivan Katchaovski** is a Ukrainian-Canadian political scientist at the University of Ottawa.  For years, he marshalled [overwhelming evidence](https://thegrayzone.com/2023/03/12/academic-journal-maidan-massacre/) demonstrating that the snipers were not affiliated with Yanukovych’s government, but pro-Maidan operatives firing from protester-occupied buildings.
 
 
