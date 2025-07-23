@@ -16,6 +16,11 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**Sebastian Sas**](https://www.youtube.com/@Sebastian_Sas) is quite succesful in deconstructing main stream narratives, often with an humoristic and ironic twist.
 - [**Syriana Analysis**](https://www.youtube.com/@SyrianaAnalysis) s an independent political commentary channel managed by award-winning journalist Kevork Almassian. 
 - [**Vladimir Borovkin**](https://www.youtube.com/@vladimirbrovkin4052) is devoted to history and contemporary politics focusing on Russia, Russian American relations, Soviet- and European History.
+- [**World Affairs in Context**](https://www.youtube.com/@lenapetrova) with Lena Petrova on World Affairs in Context, focusing on the recent developments related to international relations, geopolitical analysis, economics, and finance. 
+
+## People
+
+- **Ivan Katchaovski** is a Ukrainian-Canadian political scientist at the University of Ottawa.  For years, he marshalled [overwhelming evidence](https://thegrayzone.com/2023/03/12/academic-journal-maidan-massacre/) demonstrating that the snipers were not affiliated with Yanukovych’s government, but pro-Maidan operatives firing from protester-occupied buildings.
 
 
 
