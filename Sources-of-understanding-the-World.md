@@ -14,6 +14,7 @@ I'm interested in world politics. Here are a collection of references, besides m
 - [**Military Summary**](https://www.youtube.com/@militarysummary) provides objective information about the military conflict between Ukraine and the Russian Federation. His channel have guest from all over the world.
 - [**Neutrality Studies**](https://www.youtube.com/@neutralitystudies) with Pascal Lottaz, an Associate Professor at Kyoto University in Japan, dedicated to peace and world affairs.
 - [**Sebastian Sas**](https://www.youtube.com/@Sebastian_Sas) is quite succesful in deconstructing main stream narratives, often with an humoristic and ironic twist.
+- [**Scott Ritter**](https://www.youtube.com/@therealscottritter) provides geopolitical analysis from a veteran Marine Corps intelligence officer, United Nations weapons inspector, and experienced Russia, Middle East, and Military Affairs expert.
 - [**Syriana Analysis**](https://www.youtube.com/@SyrianaAnalysis) s an independent political commentary channel managed by award-winning journalist Kevork Almassian. 
 - [**Vladimir Borovkin**](https://www.youtube.com/@vladimirbrovkin4052) is devoted to history and contemporary politics focusing on Russia, Russian American relations, Soviet- and European History.
 - [**World Affairs in Context**](https://www.youtube.com/@lenapetrova) with Lena Petrova on World Affairs in Context, focusing on the recent developments related to international relations, geopolitical analysis, economics, and finance. 
